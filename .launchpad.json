@@ -1,0 +1,8 @@
+{
+  "npm": {
+    "token": "NPM_TOKEN"
+  },
+  "github": {
+    "token": "GITHUB_TOKEN"
+  }
+}

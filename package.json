@@ -1,0 +1,73 @@
+{
+  "name": "@ajayos/launchpad",
+  "version": "0.1.0",
+  "description": "A unified automation launchpad for building, releasing, and deploying projects across modern developer platforms.",
+  "license": "Apache-2.0",
+  "author": "Ajay O S",
+  "type": "module",
+  "bin": {
+    "launchpad": "dist/cli.js"
+  },
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "dev": "tsx src/cli.ts",
+    "build": "tsup",
+    "clean": "rm -rf dist",
+    "prepare": "npm run build"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "ajayos",
+    "launchpad",
+    "automation",
+    "devops",
+    "ci",
+    "cd",
+    "ci-cd",
+    "pipeline",
+    "release",
+    "deployment",
+    "github",
+    "github-actions",
+    "npm",
+    "npm-publish",
+    "github-pages",
+    "docker",
+    "container",
+    "container-registry",
+    "quay",
+    "quay-io",
+    "cli",
+    "nodejs",
+    "typescript",
+    "toolchain",
+    "infrastructure",
+    "automation-tool"
+  ],
+  "homepage": "https://github.com/Ajayos/launchpad#readme",
+  "bugs": {
+    "url": "https://github.com/Ajayos/launchpad/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ajayos/launchpad.git"
+  },
+  "dependencies": {
+    "commander": "^11.0.0",
+    "execa": "^9.0.0",
+    "picocolors": "^1.1.1",
+    "yaml": "^2.4.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.0.10",
+    "tsup": "^8.0.0",
+    "tsx": "^4.7.0",
+    "typescript": "^5.4.0"
+  }
+}
